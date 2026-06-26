@@ -1,0 +1,12 @@
+Prompts (consultas) utilizados en GitHub Copilot:
+
+- "Cómo centrar elementos y organizar tarjetas con CSS."
+- "Código básico para evitar que un formulario recargue la página."
+- "Cómo agregar una fila nueva a una tabla usando JavaScript."
+
+Reflexión sobre el uso de la herramienta:
+
+Para realizar este certamen me basé principalmente en las guías, ejercicios y código que hemos trabajado durante las clases. 
+Utilicé GitHub Copilot de forma general, más que nada como una ayuda para autocompletar código, escribir más rápido y salir de dudas 
+puntuales cuando no recordaba la sintaxis exacta de alguna función. La mayor parte del trabajo consistió en reutilizar mis apuntes y
+adaptar el código por mi cuenta para asegurarme de cumplir paso a paso con lo que pedía la evaluación.

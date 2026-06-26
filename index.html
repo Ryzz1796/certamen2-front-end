@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Universitario</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-mug-hot"></i>
+            <div class="logo-texto">
+                <span class="titulo">Café</span>
+                <span class="subtitulo">Universitario</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio" class="activo">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="redes-sociales">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+    </header>
+
+    <section id="inicio" class="banner">
+        <div class="banner-contenido">
+            <h2>Disfruta el mejor café<br><span>Hecho con pasión</span></h2>
+            <p>En Café Universitario seleccionamos los mejores granos<br>para brindarte una experiencia única en cada taza.</p>
+            <button class="btn-primario">Conoce nuestras promociones</button>
+        </div>
+    </section>
+
+    <section class="nosotros-productos-container">
+        
+        <div id="nosotros" class="nosotros">
+            <div class="nosotros-header">
+                <div class="icono-cafe"><i class="fa-solid fa-mug-hot"></i></div>
+                <h3>Sobre nosotros</h3>
+            </div>
+            <p>Somos una cafetería universitaria que nace con la idea de entregar calidad, calidez y buen sabor en cada producto.<br>¡Te esperamos!</p>
+        </div>
+
+        <div id="productos" class="productos">
+            <h3>Nuestros productos</h3>
+            <div class="productos-grid">
+                
+                <article class="tarjeta-producto">
+                    <img src="img/cafe-latte.jpg" alt="Café Latte">
+                    <div class="info-producto">
+                        <h4>Café Latte</h4>
+                        <p>Suave mezcla de espresso con leche vaporizada.</p>
+                        <span class="precio">$2.500</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <img src="img/muffin.jpg" alt="Muffin de Arándanos">
+                    <div class="info-producto">
+                        <h4>Muffin de Arándanos</h4>
+                        <p>Esponjoso muffin con arándanos frescos.</p>
+                        <span class="precio">$1.800</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <img src="img/torta-amor.jpg" alt="Torta amor">
+                    <div class="info-producto">
+                        <h4>Torta amor</h4>
+                        <p>Deliciosa torta amor hecha con amor</p>
+                        <span class="precio">$2.900</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="interaccion-container">
+        
+        <div class="formulario-seccion">
+            <h3><i class="fa-regular fa-envelope"></i> Solicitud de Información</h3>
+            <form id="formulario-contacto">
+                <div class="grupo-form">
+                    <label>Nombre completo:</label>
+                    <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+                <div class="grupo-form">
+                    <label>Correo electrónico:</label>
+                    <input type="email" id="correo" placeholder="Ej: juan@correo.cl" required>
+                </div>
+                <div class="grupo-form">
+                    <label>Teléfono:</label>
+                    <input type="tel" id="telefono" placeholder="Ej: +569 1234 5678" required>
+                </div>
+                <div class="grupo-form">
+                    <label>Producto de interés:</label>
+                    <select id="producto" required>
+                        <option value="">Seleccione un producto</option>
+                        <option value="Café Latte">Café Latte</option>
+                        <option value="Muffin de Arándanos">Muffin de Arándanos</option>
+                        <option value="Torta amor">Torta amor</option>
+                    </select>
+                </div>
+                <div class="grupo-form">
+                    <label>Comentario:</label>
+                    <textarea id="comentario" rows="3" placeholder="Escribe tu consulta o comentario..." required></textarea>
+                </div>
+                <button type="submit" class="btn-enviar"><i class="fa-solid fa-paper-plane"></i> Enviar Solicitud</button>
+            </form>
+        </div>
+
+        <div class="registros-seccion">
+            <h3><i class="fa-solid fa-list"></i> Solicitudes Registradas</h3>
+            <table id="tabla-registros">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Producto</th>
+                        <th>Correo electrónico</th>
+                        <th>Fecha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-contenido">
+            <div class="footer-logo">
+                <i class="fa-solid fa-mug-hot"></i>
+                <div class="logo-texto">
+                    <span class="titulo">Café</span><br>
+                    <span class="subtitulo">Universitario</span>
+                </div>
+            </div>
+            
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-phone"></i> +56 9 1234 5678</p>
+                <p><i class="fa-regular fa-envelope"></i> contacto@cafeuniversitario.cl</p>
+            </div>
+
+            <div class="footer-ubicacion">
+                <h4>Ubicación</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Inacap 1234<br>Los Angeles, Chile</p>
+            </div>
+
+            <div class="footer-redes">
+                <h4>Síguenos</h4>
+                <div class="iconos-redes">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2026 Café Universitario. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
